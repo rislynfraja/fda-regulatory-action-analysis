@@ -4,7 +4,7 @@
 
 ## Team
 
-Malak Taoujni, Filip Handjiski, David Chiu, Rislyn Raja, Aryan Bajaj
+Malak Taoujni, Filip Handjiski, David Chiu, Rislyn Raja (Project Manager), Aryan Bajaj
 
 ---
 
